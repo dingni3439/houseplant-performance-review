@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f/dingni3439/houseplant-performance-review/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-houseplant-writes-your-8bce241f)
 [![reward](https://make.fun/badge/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f/dingni3439/houseplant-performance-review/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-houseplant-writes-your-8bce241f)
 
-One line: the annual performance review a houseplant files on the person who kept it alive, mostly by accident.
+One line: the annual performance review a houseplant files on the owner who watered it in quarterly floods and rumoured sunlight.
 
 ## Run it
 

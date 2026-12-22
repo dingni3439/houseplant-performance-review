@@ -1,9 +1,9 @@
-"""Print the houseplant's annual performance review of its owner."""
+"""One line: the annual review a houseplant files on its owner."""
 
 LINE = (
-    "Annual review: exceeds expectations on sunlight, misses every "
-    "watering deadline, and took credit for my new leaf in front of "
-    "guests; overall 2/5, kept alive by neglect and one guilty Sunday soak."
+    "Exceeds expectations at apologising to a plant: watering came in "
+    "quarterly floods, sunlight was a rumour, yet we both survived the "
+    "year - promotion to the windowsill is recommended."
 )
 
 
